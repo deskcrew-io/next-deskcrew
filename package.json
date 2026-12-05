@@ -25,11 +25,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/webmilmind1/next-deskcrew.git"
+    "url": "git+https://github.com/deskcrew-io/next-deskcrew.git"
   },
   "homepage": "https://deskcrew.io/integrations/nextjs",
   "bugs": {
-    "url": "https://github.com/webmilmind1/next-deskcrew/issues",
+    "url": "https://github.com/deskcrew-io/next-deskcrew/issues",
     "email": "hello@deskcrew.io"
   },
   "author": "DeskCrew <hello@deskcrew.io> (https://deskcrew.io)",
